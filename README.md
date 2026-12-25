@@ -1,13 +1,124 @@
 # Chronic Kidney Disease Prediction
 
-This we app is created to predict the chronic kidney disease using the data from the UCI Machine Learning Repository.
+Chronic Kidney Disease Prediction Using Machine Learning
 
-The dataset contains various parameters like age, blood pressure, specific gravity, albumin, sugar, red blood cells, pus cell, pus cell clumps, bacteria, blood glucose random, blood urea, serum creatinine, sodium, potassium, hemoglobin, packed cell volume, white blood cell count, red blood cell count, hypertension, diabetes mellitus, coronary artery disease, appetite, pedal edema, anemia, and class.
+1. Project Overview
 
-The dataset is used to build a machine learning model to predict the chronic kidney disease based on the input parameters.
+Chronic Kidney Disease (CKD) is a health condition that affects the functioning of the kidneys. Early prediction can help identify potential risks and support timely medical evaluation.
 
-<img width="960" alt="image" src="https://github.com/gokulnpc/Chronic-Kidney-Disease-Prediction/assets/105941681/37e7468b-6ed2-40fa-a8cf-b937604a9640">
+This project aims to predict whether a person is affected by Chronic Kidney Disease or not using Machine Learning techniques.
 
-<img width="960" alt="image" src="https://github.com/gokulnpc/Chronic-Kidney-Disease-Prediction/assets/105941681/fd015402-7eea-4ffd-89f3-deafbde304a8">
+The application takes patient medical information as input and provides a prediction through a simple and user-friendly web interface developed using Streamlit.
 
-<img width="960" alt="image" src="https://github.com/gokulnpc/Chronic-Kidney-Disease-Prediction/assets/105941681/bfbf5729-f920-43cb-9dbe-8c2cbcfe05bb">
+2. Objectives
+
+- To predict Chronic Kidney Disease using Machine Learning.
+- To analyze patient medical information.
+- To preprocess and prepare the dataset for model training.
+- To train and evaluate Machine Learning models.
+- To develop a simple web application using Streamlit.
+
+3. Technologies Used
+
+Technology| Purpose
+Python| Programming language
+Pandas| Data manipulation
+NumPy| Numerical operations
+Scikit-learn| Machine Learning
+Streamlit| Web application development
+Jupyter Notebook| Model development and experimentation
+
+4. Dataset Description
+
+The dataset used in this project was downloaded from Kaggle.
+
+Dataset Details:
+
+- Dataset Name: Chronic Kidney Disease Dataset
+- Number of Records: 401
+- Number of Attributes: 26
+- Target Variable: Classification
+- Output Classes: CKD and Not CKD
+
+The dataset contains patient-related medical information, including:
+
+- Age
+- Blood Pressure
+- Specific Gravity
+- Albumin
+- Sugar
+- Red Blood Cells
+- Pus Cells
+- Blood Glucose Random
+- Blood Urea
+- Serum Creatinine
+- Sodium
+- Potassium
+- Hemoglobin
+- Hypertension
+- Diabetes Mellitus
+- Appetite
+- Anemia
+
+Dataset Source: Kaggle
+
+5. Data Preprocessing
+
+The following preprocessing activities were performed:
+
+- Handling missing values.
+- Removing unnecessary columns.
+- Converting categorical values into numerical values using label encoding.
+- Preparing the dataset for Machine Learning.
+- Splitting the dataset into training and testing sets.
+
+6. Machine Learning Model
+
+Machine Learning algorithms were used to train and evaluate the dataset.
+
+The models were evaluated using training and testing data to understand their prediction performance.
+
+Model Used: [Decision Tree classifier,Gaussian Naive Bayes,Random Forest Classifier,Support Vector Classifier,K-Nearest Neighbors]
+
+7. Key Features
+
+- Simple and user-friendly interface.
+- Patient medical information input.
+- Machine Learning-based prediction.
+- Displays the prediction result.
+- Streamlit-based web application.
+
+8. Project Structure
+
+Chronic-Kidney-Disease-Prediction/
+│
+├── kidney_disease.csv
+├── kidney_disease_model
+├── model.ipynb
+├── README.md
+├── requirements.txt
+└── streamlit_app.py
+
+9. Expected Output
+
+The application predicts one of the following results based on the entered patient information:
+
+- CKD Detected
+- No CKD Detected
+
+The output is intended for educational demonstration and is not a substitute for professional medical diagnosis.
+
+10. Conclusion
+
+This project demonstrates the application of Machine Learning techniques in predicting Chronic Kidney Disease using patient medical information.
+
+It also provides practical experience in data preprocessing, model development, model evaluation, and web application development using Python and Streamlit.
+
+11. Future Enhancements
+
+- Improve prediction performance.
+- Add more visualizations.
+- Enhance the user interface.
+- Explore additional Machine Learning algorithms.
+- Improve the application with additional features.
+
